@@ -1,0 +1,4 @@
+Public address: mzPxd2REeBB1oso6jh15cDydTnuFif22Dw
+Funding txid: 72c2aab58474088c9c3458ee272fd787a512742a249faa01970b32e9b792b32f
+Amount received (sats): 185395
+Confirmed: yes

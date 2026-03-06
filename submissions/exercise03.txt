@@ -1,0 +1,5 @@
+Sender public address: mzPxd2REeBB1oso6jh15cDydTnuFif22Dw
+Recipient public address: mk72BDgxzynSPZiS6STjdXSwTywtbDeofP
+Amount sent (sats): 150000
+Fee (sats): 1000
+Broadcast txid: 91d606f156e61ebbfe89ac2046b9b7da98ae07404e859d097ba020fcaff9fec8
